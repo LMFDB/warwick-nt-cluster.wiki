@@ -1,7 +1,3 @@
-hostname: lmfdb
-
-## ganglia
-
 The following are ***effective*** configuration settings, i.e. these are the diffs against the default settings.
 
 ### master lmfdb
