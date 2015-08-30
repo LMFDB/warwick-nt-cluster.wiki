@@ -1,3 +1,3 @@
 Welcome to the warwick-nt-cluster wiki!
 
-[lmfdb](lmfdb)
+[Ganglia Setup](ganglia)
